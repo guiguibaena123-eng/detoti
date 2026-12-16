@@ -234,6 +234,26 @@
     var r = window.scrollY > 8;
     if (r !== rolouAntes) { topo.classList.toggle("rolou", r); rolouAntes = r; }
   }
+  /* seta do pé da primeira tela: some quando a pessoa começa a descer */
+  var setaEntrada = $("[data-entrada-seta]"), setaPedida = false;
+  function confereSeta() { setaPedida = false; setaEntrada.classList.toggle("sumiu", window.scrollY > 40); }
+  // nunca em cima dos botões do galão: se cair sobre eles, sobe para logo acima
+  function posicionaSeta() {
+    var ctl = $(".galao-controles"); setaEntrada.style.bottom = "";
+    if (!ctl) return;
+    var s = setaEntrada.getBoundingClientRect(), c = ctl.getBoundingClientRect(), y = window.scrollY;
+    if (s.bottom > c.top + y && s.top < c.bottom + y) setaEntrada.style.bottom = (innerHeight - (c.top + y) + 8) + "px";
+  }
+  if (setaEntrada) {
+    posicionaSeta(); confereSeta();
+    window.addEventListener("resize", posicionaSeta);
+    // o galão e a fonte terminam de montar depois: confere de novo
+    window.addEventListener("load", posicionaSeta);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(posicionaSeta);
+    setTimeout(posicionaSeta, 700);
+    window.addEventListener("scroll", function () { if (!setaPedida) { setaPedida = true; requestAnimationFrame(confereSeta); } }, { passive: true });
+  }
+
   window.addEventListener("scroll", function () {
     if (!rolouPedido) { rolouPedido = true; requestAnimationFrame(confereTopo); }
   }, { passive: true });
