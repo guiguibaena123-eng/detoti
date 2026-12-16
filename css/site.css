@@ -1073,3 +1073,9 @@ a.produto-arte svg { transition: transform .5s var(--mola); }
   .linha-grupos a { min-height: 2.8rem; }
   .linha-outras > div a { padding-inline: .75rem; font-size: .93rem; }
 }
+
+/* seta animada acima de "Quatro linhas num só pedido" */
+.linhas-seta { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; margin-bottom: .35rem; border-radius: 50%; border: 1.5px solid var(--tinta); color: var(--azul); animation: linhas-seta 1.8s var(--suave) infinite; }
+.linhas-seta svg { width: 1.2rem; height: 1.2rem; transform: rotate(90deg); }
+@keyframes linhas-seta { 0%, 100% { transform: translateY(0); } 45% { transform: translateY(.55rem); } 70% { transform: translateY(-.1rem); } }
+@media (prefers-reduced-motion: reduce) { .linhas-seta { animation: none; } }
