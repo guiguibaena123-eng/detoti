@@ -17,8 +17,8 @@
   var cartao = C.cartao;
 
   /* ---------- página ---------- */
-  var outras = D.LINHAS.map(function (l) {
-    return '<a href="' + l.pagina + '" style="--cor:' + l.cor + '"' + (l === linha ? ' aria-current="page"' : "") + ">" + esc(l.curto) + "</a>";
+  var outras = D.LINHAS.map(function (l, i) {
+    return '<a href="' + l.pagina + '" style="--cor:' + l.cor + '"' + (l === linha ? ' aria-current="page"' : "") + "><small>" + dois(i + 1) + "</small>" + esc(l.curto) + "</a>";
   }).join("");
   var grupos = linha.grupos.filter(function (g) { return g.produtos.length; });
 
@@ -28,10 +28,10 @@
     '<header class="linha-cabeca">' +
       '<div class="linha-faixa"><p class="linha-num">Linha ' + dois(idx + 1) + " / " + dois(D.LINHAS.length) + "</p><h1>" + esc(linha.nome) + "</h1></div>" +
       '<div class="linha-info"><p class="linha-chamada">' + esc(linha.chamada) + '</p><p class="linha-conta"><b>' + linha.total + "</b> produtos em <b>" + grupos.length + '</b> grupos</p></div>' +
-      '<nav class="linha-outras" aria-label="Linhas de produtos">' + outras + "</nav>" +
+      '<nav class="linha-outras" aria-labelledby="t-outras-linhas"><p id="t-outras-linhas">Ver outra linha</p><div>' + outras + "</div></nav>" +
     "</header>" +
-    '<nav class="linha-grupos" aria-label="Grupos desta linha"><p>Ir para</p><ul>' + grupos.map(function (g) {
-      return '<li><a href="#g-' + g.id + '">' + esc(g.nome) + "<span>" + g.produtos.length + "</span></a></li>";
+    '<nav class="linha-grupos" aria-labelledby="t-ir-para"><p id="t-ir-para">Ir para <span>' + grupos.length + " grupos</span></p><ul>" + grupos.map(function (g, i) {
+      return '<li><a href="#g-' + g.id + '"><small>' + dois(i + 1) + "</small><b>" + esc(g.nome) + "</b><span>" + g.produtos.length + (g.produtos.length > 1 ? " itens" : " item") + "</span>" + svg("i-seta") + "</a></li>";
     }).join("") + "</ul></nav>" +
     grupos.map(function (g, i) {
       return '<section class="grupo" id="g-' + g.id + '" aria-labelledby="gt-' + g.id + '"><h2 id="gt-' + g.id + '"><span>' + dois(i + 1) + "</span>" + esc(g.nome) + "</h2>" +

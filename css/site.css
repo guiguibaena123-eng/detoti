@@ -1040,3 +1040,36 @@ a.produto-arte svg { transition: transform .5s var(--mola); }
 .linhas .secao-cabeca h2 { white-space: nowrap; font-size: clamp(1rem, 6.3cqi, 3.2rem); }
 .rotulo-faixa { container-type: inline-size; }
 .rotulo-faixa h3 { white-space: nowrap; font-size: clamp(.9rem, 8.2cqi, 2.72rem); }
+
+/* ---------- topo da linha: "Ver outra linha" em grade 2×2 e "Ir para" organizado ---------- */
+.linha-cabeca .linha-outras { display: grid; align-content: center; gap: .6rem; justify-content: stretch; padding: 1.4rem clamp(1.25rem, 3vw, 2.5rem) 1.6rem; }
+.linha-outras > p { font: 800 .74rem/1 var(--texto); letter-spacing: .1em; text-transform: uppercase; color: var(--tinta-2); }
+.linha-outras > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+.linha-outras > div a { justify-content: flex-start; min-height: 2.9rem; padding: .5rem .95rem; border-radius: 10px; gap: .55rem; white-space: nowrap; }
+.linha-outras > div a::before { order: -1; flex: none; }
+.linha-outras > div a small { order: 1; margin-left: auto; font: 800 .72rem/1 var(--texto); color: var(--tinta-2); font-variant-numeric: tabular-nums; }
+.linha-outras > div a { font-size: .98rem; min-width: 0; }
+.linha-outras > div a[aria-current] small { color: rgba(255, 255, 255, .7); }
+
+.linha-grupos { display: block; margin: 1.5rem 0 .5rem; background: var(--rotulo); border: 1px solid var(--plastico-2); border-radius: 12px; padding: 1.1rem clamp(1rem, 2.5vw, 1.5rem) 1.25rem; }
+.linha-grupos > p { display: flex; align-items: baseline; gap: .6rem; margin-bottom: .85rem; }
+.linha-grupos > p span { font: 600 .9rem/1 var(--texto); letter-spacing: 0; text-transform: none; color: var(--tinta-2); }
+.linha-grupos ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: .5rem; flex-wrap: nowrap; }
+.linha-grupos li { min-width: 0; }
+.linha-grupos a { display: flex; align-items: center; gap: .7rem; height: 100%; min-height: 3rem; padding: .55rem .8rem .55rem .9rem; border-radius: 10px; background: var(--plastico); border: 1px solid transparent; transition: border-color .2s, background-color .2s; }
+.linha-grupos a:hover, .linha-grupos a:focus-visible { background: #fff; border-color: var(--tinta); }
+.linha-grupos a small { flex: none; font: 900 1rem/1 var(--cond); color: var(--azul); font-variant-numeric: tabular-nums; }
+.linha-grupos a b { flex: 1; min-width: 0; font-weight: 600; font-size: .97rem; line-height: 1.25; }
+.linha-grupos a span { flex: none; padding: .25rem .5rem; border-radius: 999px; background: #fff; border: 1px solid var(--plastico-2); font: 700 .78rem/1 var(--texto); color: var(--tinta-2); font-variant-numeric: tabular-nums; }
+.linha-grupos a svg { flex: none; width: .95rem; height: .95rem; color: var(--tinta-2); transform: rotate(90deg); transition: transform .3s var(--mola); }
+.linha-grupos a:hover svg { transform: rotate(90deg) translateX(3px); }
+
+@media (max-width: 900px) {
+  .linha-cabeca .linha-outras { padding-top: 0; }
+}
+@media (max-width: 640px) {
+  .linha-grupos { margin-top: 1.25rem; }
+  .linha-grupos ul { display: grid; grid-template-columns: minmax(0, 1fr); overflow: visible; width: auto; margin: 0; padding: 0; }
+  .linha-grupos a { min-height: 2.8rem; }
+  .linha-outras > div a { padding-inline: .75rem; font-size: .93rem; }
+}
