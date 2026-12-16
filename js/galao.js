@@ -152,8 +152,12 @@
       c.textAlign = "left";
       // faixa colorida com o nome
       var y = 26.5 * u;
-      c.font = "900 " + 11.2 * u + "px 'Fredoka', Arial, sans-serif";
-      var nomes = quebra(c, l.nome.toUpperCase(), 86 * u), lh = 11.2 * u * .98;
+      // nome da linha numa linha só: diminui a letra até caber na largura do rótulo
+      var tamNome = 11.2 * u, nomeTxt = l.nome.toUpperCase();
+      c.font = "900 " + tamNome + "px 'Fredoka', Arial, sans-serif";
+      var largNome = c.measureText(nomeTxt).width;
+      if (largNome > 86 * u) { tamNome *= 86 * u / largNome; c.font = "900 " + tamNome + "px 'Fredoka', Arial, sans-serif"; }
+      var nomes = [nomeTxt], lh = tamNome * .98;
       var hFaixa = nomes.length * lh + 5.8 * u;
       c.fillStyle = l.cor; c.fillRect(0, y, LW, hFaixa);
       c.fillStyle = "#1C2B33";

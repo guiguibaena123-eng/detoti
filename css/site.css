@@ -1032,5 +1032,11 @@ a.produto-arte svg { transition: transform .5s var(--mola); }
    para palavras compridas ("DESENGORDURANTE", "EQUIPAMENTOS") caberem inteiras */
 .pp-info, .op-info, .linha-faixa { container-type: inline-size; }
 .pp h1, .op-info h1 { font-size: clamp(1.35rem, 8.4cqi, 3.2rem); }
-.linha-faixa h1 { font-size: clamp(1.6rem, 9.6cqi, 4.4rem); }
+.linha-faixa h1 { font-size: clamp(.9rem, 7.9cqi, 4.4rem); white-space: nowrap; }
 .pp h1, .op-info h1, .linha-faixa h1, .pp-nada h1 { overflow-wrap: break-word; }
+
+/* "Quatro linhas num só pedido" centralizado e numa linha só; nomes das linhas numa linha só */
+.linhas .secao-cabeca { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; container-type: inline-size; }
+.linhas .secao-cabeca h2 { white-space: nowrap; font-size: clamp(1rem, 6.3cqi, 3.2rem); }
+.rotulo-faixa { container-type: inline-size; }
+.rotulo-faixa h3 { white-space: nowrap; font-size: clamp(.9rem, 8.2cqi, 2.72rem); }
