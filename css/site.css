@@ -1100,5 +1100,7 @@ a.produto-arte svg { transition: transform .5s var(--mola); }
 /* computador: o pé da primeira tela fica livre para a seta (abertura sobe e o galão respeita a altura) */
 @media (min-width: 901px) and (hover: hover) and (pointer: fine) {
   .abertura { padding-bottom: 8.5rem; min-height: calc(100svh - 2rem); }
-  .galao-cena { --S: clamp(190px, min(22vw, (100svh - 27rem) / 1.86), 320px); }
+  /* galão maior e mais alto (pedido do dono) */
+  .galao-cena { --S: clamp(210px, min(26vw, (100svh - 22rem) / 1.86), 380px); }
+  .galao-palco { margin-top: -4.5rem; }
 }
