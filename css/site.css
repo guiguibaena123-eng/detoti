@@ -1077,7 +1077,7 @@ a.produto-arte svg { transition: transform .5s var(--mola); }
 
 /* seta animada no pé da primeira tela (some ao começar a descer; leva às linhas) */
 .linhas-seta {
-  position: fixed; left: max(var(--margem), calc((100% - var(--largura)) / 2 + var(--margem))); bottom: 2.1rem; z-index: 30;
+  position: fixed; left: 50%; translate: -50% 0; bottom: 3.25rem; z-index: 30;
   display: grid; place-items: center; width: 2.9rem; height: 2.9rem; border-radius: 50%;
   border: 1.5px solid var(--tinta); background: rgba(255, 255, 255, .85); color: var(--azul);
   box-shadow: 0 10px 22px -14px rgba(28, 43, 51, .55); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
@@ -1095,4 +1095,10 @@ a.produto-arte svg { transition: transform .5s var(--mola); }
 /* tablet em pé: o galão também respeita a altura, deixando o pé da tela livre para a seta */
 @media (min-width: 641px) and (max-width: 900px) and (orientation: portrait) {
   .galao-cena { --S: clamp(190px, min(30vw, (100svh - 36rem) / 1.86), 320px); }
+}
+
+/* computador: o pé da primeira tela fica livre para a seta (abertura sobe e o galão respeita a altura) */
+@media (min-width: 901px) and (hover: hover) and (pointer: fine) {
+  .abertura { padding-bottom: 8.5rem; min-height: calc(100svh - 2rem); }
+  .galao-cena { --S: clamp(190px, min(22vw, (100svh - 27rem) / 1.86), 320px); }
 }
