@@ -239,10 +239,21 @@
   function confereSeta() { setaPedida = false; setaEntrada.classList.toggle("sumiu", window.scrollY > 40); }
   // nunca em cima dos botões do galão: se cair sobre eles, sobe para logo acima
   function posicionaSeta() {
-    var ctl = $(".galao-controles"); setaEntrada.style.bottom = "";
-    if (!ctl) return;
-    var s = setaEntrada.getBoundingClientRect(), c = ctl.getBoundingClientRect(), y = window.scrollY;
-    if (s.bottom > c.top + y && s.top < c.bottom + y) setaEntrada.style.bottom = (innerHeight - (c.top + y) + 8) + "px";
+    // não encosta no parágrafo da abertura nem nos botões do galão: se encostar, desce um pouco
+    setaEntrada.style.bottom = "";
+    var s = setaEntrada.getBoundingClientRect(), y = window.scrollY, baixo = 0;
+    // posição final (sem as animações de entrada, que deslocam com transform)
+    function caixa(el) {
+      var t = 0, l = 0, e = el;
+      while (e) { t += e.offsetTop; l += e.offsetLeft; e = e.offsetParent; }
+      return { top: t - y, bottom: t - y + el.offsetHeight, left: l, right: l + el.offsetWidth };
+    }
+    [".abertura-sub", ".galao-controles"].forEach(function (q) {
+      var el = $(q); if (!el) return;
+      var c = caixa(el);
+      if (s.right > c.left && s.left < c.right && s.bottom > c.top + y && s.top < c.bottom + y) baixo = Math.max(baixo, c.bottom + y - s.top + 10);
+    });
+    if (baixo) setaEntrada.style.bottom = Math.max(14, innerHeight - s.bottom - baixo) + "px";
   }
   if (setaEntrada) {
     posicionaSeta(); confereSeta();
@@ -250,7 +261,12 @@
     // o galão e a fonte terminam de montar depois: confere de novo
     window.addEventListener("load", posicionaSeta);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(posicionaSeta);
-    setTimeout(posicionaSeta, 700);
+    setTimeout(posicionaSeta, 700); setTimeout(posicionaSeta, 1600); setTimeout(posicionaSeta, 3200);
+    // o galão e o texto se acomodam depois: recalcula quando algum deles mudar de tamanho
+    if (window.ResizeObserver) {
+      var ro = new ResizeObserver(function () { requestAnimationFrame(posicionaSeta); });
+      [".abertura", ".abertura-texto", ".abertura-sub", ".galao-palco"].forEach(function (q) { if ($(q)) ro.observe($(q)); });
+    }
     window.addEventListener("scroll", function () { if (!setaPedida) { setaPedida = true; requestAnimationFrame(confereSeta); } }, { passive: true });
   }
 
