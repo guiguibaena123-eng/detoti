@@ -40,9 +40,13 @@ window.DETOTI.PRODUTOS = {
           { marca: "Detergente Líquido Ypê Neutro", tam: ["500 mL", "5 L"], foto: "img/produtos/detergente-neutro-detergente-liquido-ype-neutro-2.webp", fotos: ["img/produtos/detergente-neutro-detergente-liquido-ype-neutro-3.webp"], fabricante: "Ypê" },
           { marca: "Detergente Líquido Agi Fácil Neutro", tam: ["500 mL"], foto: "img/produtos/detergente-neutro-detergente-liquido-agifacil-neutro.webp", fabricante: "Archote" },
           { marca: "Detergente Líquido Ypê Clear", tam: ["500 mL"], foto: "img/produtos/detergente-neutro-detergente-liquido-ype-clear.webp", fabricante: "Ypê" },
-          { marca: "Dergente Limpol Cristal", tam: ["500 mL"], foto: "img/produtos/detergente-neutro-dergente-limpol-cristal.webp", fabricante: "Bombril" }
+          { marca: "Dergente Limpol Cristal", tam: ["500 mL", "5 L"], foto: "img/produtos/detergente-neutro-dergente-limpol-cristal.webp", fabricante: "Bombril", fotos: ["img/produtos/detergente-neutro-dergente-limpol-cristal-2.webp"] }
         ] },
-      { nome: "Desengordurante", emb: "galao", tam: ["5 L"], desc: "Cozinhas, coifas e pisos com gordura." },
+      { nome: "Desengordurante", emb: "galao", tam: ["5 L"], desc: "Cozinhas, coifas e pisos com gordura.",
+        variacoes: [
+          { marca: "Detergente Desincrustrante Seven Grill", tam: ["1 L", "5 L"], foto: "img/produtos/desengordurante-detergente-desincrustrante-seven-grill.webp", fotos: ["img/produtos/desengordurante-detergente-desincrustrante-seven-grill-2.webp"], fabricante: "Sevengel" },
+          { marca: "Desincrustrante PROKitchen Limpa Coifa e Grill", tam: ["5 L"], foto: "img/produtos/desengordurante-desincrustrante-prokitchen-limpa-coifa-e-gri.webp", fabricante: "Audax" }
+        ] },
       { nome: "Limpador pesado alcalino", emb: "galao", tam: ["5 L"], desc: "Sujeira difícil em pisos e áreas externas.",
         descricao: "Limpador de alta ação para sujeira difícil: barro, fuligem, manchas de pneu e encardido em pisos de garagens, calçadas, quadras e áreas externas. Pode ser usado com esfregão, vassoura ou lavadora de piso. Use luvas e enxágue bem depois da aplicação.",
         ficha: [["Aparência", "Líquido"], ["Cor", "Incolor a verde"], ["Perfume", "Sem perfume"], ["pH", "Alcalino (12 a 13,5)"], ["Princípio ativo", "Hidróxido de sódio e tensoativos"], ["Diluição de uso", "1:20 a 1:100, conforme a sujeira"], ["Validade", "24 meses"], ["Cuidados", "Usar luvas e óculos; enxaguar bem"]] }
@@ -81,17 +85,38 @@ window.DETOTI.PRODUTOS = {
           { marca: "Água Sanitária Facilita", tam: ["1 L", "2 L", "5 L"], foto: "img/produtos/facilita-agua-sanitaria-facilita-5.webp", fotos: ["img/produtos/facilita-agua-sanitaria-facilita-7.webp","img/produtos/facilita-agua-sanitaria-facilita-8.webp"], fabricante: "Audax" },
           { marca: "Água Sanitária Agi Fácil", tam: ["1 L", "2 L", "5 L"], foto: "img/produtos/facilita-agua-sanitaria-agi-facil.webp", fotos: ["img/produtos/facilita-agua-sanitaria-agi-facil-2.webp","img/produtos/facilita-agua-sanitaria-agi-facil-3.webp"], fabricante: "Archote" }
         ] },
-      { nome: "Cloro líquido 12%", emb: "galao", tam: ["5 L"], desc: "Alta concentração para diluir.",
+      { nome: "Hipoclorito de Sódio", emb: "galao", tam: ["1 L", "5 L"], desc: "Alta concentração para diluir.",
         descricao: "Hipoclorito de sódio em alta concentração, para quem precisa diluir e render mais. Usado na desinfecção de grandes áreas, caixas d'água, pisos, banheiros coletivos e no tratamento de água. Manuseie com luvas e sempre diluído conforme a orientação do rótulo.",
-        ficha: [["Aparência", "Líquido"], ["Cor", "Amarelo-esverdeado"], ["Odor", "Característico de cloro"], ["Princípio ativo", "Hipoclorito de sódio"], ["Teor de cloro ativo", "10% a 12%"], ["Uso", "Sempre diluído"], ["Validade", "3 a 6 meses"], ["Cuidados", "Usar luvas e óculos; guardar fechado e longe do sol"]] }
+        ficha: [["Aparência", "Líquido"], ["Cor", "Amarelo-esverdeado"], ["Odor", "Característico de cloro"], ["Princípio ativo", "Hipoclorito de sódio"], ["Teor de cloro ativo", "10% a 12%"], ["Uso", "Sempre diluído"], ["Validade", "3 a 6 meses"], ["Cuidados", "Usar luvas e óculos; guardar fechado e longe do sol"]],
+        variacoes: [
+          { marca: "Hipoclorito de Sódio Butterfly", tam: ["1 L", "5 L"], foto: "img/produtos/hipoclorito-de-sodio-hipoclorito-de-sodio-butterfly.webp", fabricante: "Audax", fotos: ["img/produtos/hipoclorito-de-sodio-hipoclorito-de-sodio-butterfly-2.webp"] },
+          { marca: "Hipoclorito de Sódio Agi Pro Deep Wash", tam: ["5 L"], foto: "img/produtos/hipoclorito-de-sodio-hipoclorito-de-sodio-agi-pro.webp", fabricante: "Archote" }
+        ] },
+      { nome: "Detergente Clorado", emb: "galao", tam: ["5 L"],
+        variacoes: [
+          { marca: "Detergente Clorado Gold", tam: ["5 L"], foto: "img/produtos/detergente-clorado-detergente-clorado-gold.webp", fabricante: "Audax" },
+          { marca: "Detergente Clorado Agi Pro Cleene", tam: ["5 L"], foto: "img/produtos/detergente-clorado-detergente-clorado-agi-pro-cleene.webp", fabricante: "Archote" }
+        ] }
     ] },
     { grupo: "Limpadores multiuso e limpa-vidros", produtos: [
       { nome: "Limpador multiuso", emb: "borrifador", tam: ["500 mL", "5 L"], desc: "Bancadas, azulejos, portas e eletrodomésticos.",
         descricao: "Limpador pronto para uso que tira gordura e sujeira do dia a dia de bancadas, mesas, azulejos, portas, interruptores e eletrodomésticos. Seca rápido e não deixa resíduos. A versão de 5 L serve para reabastecer os borrifadores.",
-        ficha: [["Aparência", "Líquido"], ["Cor", "Incolor ou azul"], ["Perfume", "Leve"], ["pH", "Levemente alcalino (8 a 10)"], ["Princípio ativo", "Tensoativos e solventes"], ["Uso", "Pronto para uso"], ["Secagem", "Rápida, sem resíduo"], ["Validade", "24 meses"]] },
+        ficha: [["Aparência", "Líquido"], ["Cor", "Incolor ou azul"], ["Perfume", "Leve"], ["pH", "Levemente alcalino (8 a 10)"], ["Princípio ativo", "Tensoativos e solventes"], ["Uso", "Pronto para uso"], ["Secagem", "Rápida, sem resíduo"], ["Validade", "24 meses"]],
+        variacoes: [
+          { marca: "Limpador Veja Multiuso Gold Original", tam: ["500 mL"], foto: "img/produtos/limpador-multiuso-limpador-veja-multiuso-gold-original.webp", fotos: ["img/produtos/limpador-multiuso-limpador-veja-multiuso-gold-original-2.webp"], fabricante: "Veja" },
+          { marca: "Limpador Multiuso Facilita", tam: ["500 mL"], foto: "img/produtos/limpador-multiuso-limpador-multiuso-facilita.webp", fabricante: "Audax", fotos: ["img/produtos/limpador-multiuso-limpador-multiuso-facilita-2.webp","img/produtos/limpador-multiuso-limpador-multiuso-facilita-3.webp","img/produtos/limpador-multiuso-limpador-multiuso-facilita-4.webp","img/produtos/limpador-multiuso-limpador-multiuso-facilita-5.webp"] },
+          { marca: "Multiuso Perfumado Incolor Valência", tam: ["5 L"], foto: "img/produtos/limpador-multiuso-multiuso-perfumado-incolor-valencia.webp", fabricante: "Valência" },
+          { marca: "Multiuso Poly Valência", tam: ["5 L"], foto: "img/produtos/limpador-multiuso-multiuso-poly-valencia.webp", fabricante: "Valência" },
+          { marca: "Limpador Multiplic Multiuso Butterfly", tam: ["5 L"], foto: "img/produtos/limpador-multiuso-limpador-multiplic-multiuso-butterfly.webp", fabricante: "Audax" }
+        ] },
       { nome: "Limpa-vidros", emb: "borrifador", tam: ["500 mL", "5 L"], desc: "Vidros e espelhos sem manchas.",
         descricao: "Limpa vidros, espelhos, janelas, vitrines e telas de vidro sem deixar manchas nem marcas de pano. Secagem rápida e brilho na hora. Aplique com borrifador e espalhe com pano macio ou papel toalha.",
-        ficha: [["Aparência", "Líquido"], ["Cor", "Azul"], ["Perfume", "Leve"], ["pH", "Levemente alcalino (8 a 10)"], ["Princípio ativo", "Álcool e tensoativos"], ["Uso", "Pronto para uso"], ["Secagem", "Rápida, sem manchas"], ["Validade", "24 meses"]] }
+        ficha: [["Aparência", "Líquido"], ["Cor", "Azul"], ["Perfume", "Leve"], ["pH", "Levemente alcalino (8 a 10)"], ["Princípio ativo", "Álcool e tensoativos"], ["Uso", "Pronto para uso"], ["Secagem", "Rápida, sem manchas"], ["Validade", "24 meses"]],
+        variacoes: [
+          { marca: "Limpa Vidros Veja Vidrex", tam: ["500 mL"], foto: "img/produtos/limpa-vidros-limpa-vidros-veja-vidrex.webp", fabricante: "Veja" },
+          { marca: "Limpa Vidros Facilita", tam: ["500 mL"], foto: "img/produtos/limpa-vidros-limpa-vidros-facilita.webp", fabricante: "Audax" },
+          { marca: "Limpa Vidros Vidrax Butterfly", tam: ["5 L"], foto: "img/produtos/limpa-vidros-limpa-vidros-vidrax-butterfly.webp", fabricante: "Audax" }
+        ] }
     ] },
     { grupo: "Ceras e produtos para pisos", produtos: [
       { nome: "Cera líquida", emb: "galao", tam: ["5 L"], desc: "Brilho e proteção para pisos.",
