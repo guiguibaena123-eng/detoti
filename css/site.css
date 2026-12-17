@@ -997,7 +997,9 @@ a.produto-arte svg { transition: transform .5s var(--mola); }
 .opcao .produto-mais { margin-top: auto; }
 .opcao .produto-corpo { gap: .45rem; }
 
-.pp-marca { font: 800 .95rem/1 var(--texto); letter-spacing: .08em; text-transform: uppercase; color: var(--azul-texto); margin-bottom: -.4rem; }
+.pp-marca { font: 800 .95rem/1 var(--texto); letter-spacing: .08em; text-transform: uppercase; color: var(--azul-texto); }
+/* marca em cima; a linha fica logo acima do nome do produto */
+.pp-marca + .pp-linha { margin-bottom: -.4rem; }
 .pp-arte.tem-foto { background: #fff; }
 .pp-contato { margin-top: .75rem; display: flex; }
 .pp-whats { min-height: 3.5rem; padding-inline: 1.75rem; font-size: 1.1rem; gap: .6rem; }

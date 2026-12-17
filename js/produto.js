@@ -85,8 +85,8 @@
       '<div class="pp-arte' + (v.foto ? " tem-foto" : "") + '">' + arte(v, l, true) +
         '<p class="pp-selo">Linha ' + dois(idx + 1) + " / " + dois(D.LINHAS.length) + "</p></div>" +
       '<div class="pp-info">' +
-        '<a class="pp-linha" href="' + l.pagina + "#g-" + g.id + '"><span></span>' + esc(l.nome) + " · " + esc(g.nome) + "</a>" +
         (v.marca ? '<p class="pp-marca">' + esc(v.marca) + "</p>" : "") +
+        '<a class="pp-linha" href="' + l.pagina + "#g-" + g.id + '"><span></span>' + esc(l.nome) + " · " + esc(g.nome) + "</a>" +
         "<h1>" + esc(v.nome) + "</h1>" +
         (v.desc ? '<p class="pp-desc">' + esc(v.desc) + "</p>" : "") +
         (v.detalhes ? '<p class="pp-detalhes">' + esc(v.detalhes) + "</p>" : "") +
