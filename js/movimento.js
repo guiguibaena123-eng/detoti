@@ -147,6 +147,7 @@
   // usa a propriedade "translate" (separada de "transform"), para somar com a entrada do galão
   var palco = document.querySelector(".galao-palco");
   var textoAbertura = document.querySelector(".abertura-texto");
+  var lado = window.matchMedia("(min-width: 901px)");
   var progresso = document.createElement("div");
   progresso.className = "progresso"; progresso.setAttribute("aria-hidden", "true");
   var topo = document.querySelector(".topo");
@@ -182,9 +183,16 @@
     var m = maxY();
     var px = (m ? y / m : 0).toFixed(4);
     if (px !== ultimoP) { progresso.style.transform = "scaleX(" + px + ")"; ultimoP = px; }
-    if (y < altura * 1.2) {
-      if (palco) palco.style.translate = "0 " + (y * .1).toFixed(1) + "px";
-      if (textoAbertura) textoAbertura.style.translate = "0 " + (y * .04).toFixed(1) + "px";
+    // só quando o galão fica AO LADO do texto (computador): empilhado (celular/tablet),
+    // descer o galão jogava as abas por cima do texto logo abaixo
+    if (lado.matches) {
+      if (y < altura * 1.2) {
+        if (palco) palco.style.translate = "0 " + (y * .1).toFixed(1) + "px";
+        if (textoAbertura) textoAbertura.style.translate = "0 " + (y * .04).toFixed(1) + "px";
+      }
+    } else if (palco && palco.style.translate) {
+      palco.style.translate = "";
+      if (textoAbertura) textoAbertura.style.translate = "";
     }
     if (rolando) pede();
   }

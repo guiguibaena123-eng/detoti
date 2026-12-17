@@ -1104,3 +1104,17 @@ a.produto-arte svg { transition: transform .5s var(--mola); }
   .galao-cena { --S: clamp(210px, min(26vw, (100svh - 22rem) / 1.86), 380px); }
   .galao-palco { margin-top: -4.5rem; }
 }
+
+/* celulares estreitos: topo da página de linha sem nada encavalado */
+@media (max-width: 440px) {
+  /* "Ver outra linha": sem o número, o nome cabe inteiro no botão */
+  .linha-outras > div a { padding: .5rem .75rem; gap: .45rem; font-size: .94rem; }
+  .linha-outras > div a small { display: none; }
+  /* "Ir para": espaços menores, e a palavra longa quebra antes de bater no "N itens" */
+  .linha-grupos a { gap: .5rem; padding: .5rem .6rem .5rem .7rem; }
+  .linha-grupos a b { font-size: .92rem; overflow-wrap: anywhere; hyphens: auto; }
+}
+@media (max-width: 359px) {
+  .linha-outras > div { grid-template-columns: minmax(0, 1fr); }
+  .linha-grupos a span { display: none; }
+}
