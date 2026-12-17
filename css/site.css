@@ -1120,3 +1120,34 @@ a.produto-arte svg { transition: transform .5s var(--mola); }
   .linha-outras > div { grid-template-columns: minmax(0, 1fr); }
   .linha-grupos a span { display: none; }
 }
+
+/* fotos reais: o produto aparece inteiro (sem cortar), com respiro, em fundo branco */
+.produto-arte img { position: absolute; inset: 0; }
+.produto-arte img, .pp-arte img, .op-arte img { object-fit: contain; box-sizing: border-box; padding: 6% 8%; }
+.pp-arte img { padding: 2.2rem 2rem 1.6rem; }
+.produto-arte:has(img), .pp-arte:has(img), .op-arte:has(img) { background: #fff; }
+
+/* colagem das fotos de todas as marcas no topo da lista de opções (fotos já sem margem branca, mesma altura) */
+.op-cabeca:has(.colagem) { grid-template-columns: minmax(0, 30rem) minmax(0, 1fr); }
+.op-arte.colagem { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: center; align-content: center; gap: .9rem .6rem; padding: 1.8rem 1.4rem 1.6rem 2rem; }
+.op-arte.colagem img { position: static; inset: auto; flex: 0 1 auto; min-width: 0; width: auto; height: 8.5rem; max-width: calc((100% - (var(--n) - 1) * .6rem) / var(--n) * 2.2); padding: 0; object-fit: contain; object-position: center bottom; mix-blend-mode: multiply; }
+.op-arte.colagem:has(img:nth-child(5)) img { height: 6.5rem; }
+@media (max-width: 900px) {
+  .op-cabeca:has(.colagem) { grid-template-columns: minmax(0, 1fr); }
+  .op-arte.colagem { aspect-ratio: auto; padding: 1.6rem 1rem 1.2rem; }
+  .op-arte.colagem img, .op-arte.colagem:has(img:nth-child(5)) img { height: 5.2rem; max-width: 22%; }
+}
+
+/* várias fotos da marca: miniaturas embaixo da foto grande */
+.pp-arte.tem-galeria img:not(.pp-miniaturas img) { padding-bottom: 6.6rem; }
+.pp-miniaturas { position: absolute; left: 0; right: 0; bottom: 1rem; display: flex; justify-content: center; flex-wrap: wrap; gap: .5rem; padding: 0 1rem; }
+.pp-miniaturas button { width: 4.4rem; height: 4.4rem; padding: .3rem; border: 1px solid var(--plastico-2); border-radius: 12px; background: #fff; cursor: pointer; transition: border-color .2s, box-shadow .2s, transform .2s var(--mola); }
+.pp-miniaturas button:hover { transform: translateY(-2px); border-color: var(--cor); }
+.pp-miniaturas button[aria-current="true"] { border: 2px solid var(--cor); box-shadow: 0 4px 12px rgb(0 0 0 / .08); }
+.pp-miniaturas button:focus-visible { outline: 3px solid var(--cor); outline-offset: 2px; }
+.pp-miniaturas img { position: static; width: 100%; height: 100%; padding: 0; object-fit: contain; }
+@media (max-width: 900px) {
+  .pp-arte.tem-galeria { aspect-ratio: auto; height: 24rem; }
+  .pp-arte.tem-galeria img:not(.pp-miniaturas img) { padding-bottom: 5.6rem; }
+  .pp-miniaturas button { width: 3.6rem; height: 3.6rem; }
+}

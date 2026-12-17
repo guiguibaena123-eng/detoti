@@ -29,8 +29,8 @@
       var vid = slug(v.marca || "opcao") || "opcao", k = 2;
       while (usados[vid]) vid = slug(v.marca || "opcao") + "-" + k++;
       usados[vid] = 1;
-      return { id: vid, marca: v.marca || "", nome: v.nome || prod.nome, tam: (v.tam && v.tam.length ? v.tam : prod.tam).filter(Boolean),
-        desc: v.desc || prod.desc, detalhes: v.detalhes || prod.detalhes, descricao: v.descricao || prod.descricao, ficha: v.ficha && v.ficha.length ? v.ficha : prod.ficha, foto: v.foto || prod.foto || "", exemplo: !!v.exemplo, produto: prod,
+      return { id: vid, marca: v.marca || "", fabricante: v.fabricante || v.marca || "", nome: v.nome || prod.nome, tam: (v.tam && v.tam.length ? v.tam : prod.tam).filter(Boolean),
+        desc: v.desc || prod.desc, detalhes: v.detalhes || prod.detalhes, descricao: v.descricao || prod.descricao, ficha: v.ficha && v.ficha.length ? v.ficha : prod.ficha, foto: v.foto || prod.foto || "", fotos: v.foto ? [v.foto].concat(v.fotos || []) : (v.fotos || []).slice(), exemplo: !!v.exemplo, produto: prod,
         pagina: "produto.html?p=" + prod.id + "&v=" + vid };
     });
   }
