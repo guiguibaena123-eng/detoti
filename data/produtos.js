@@ -36,16 +36,16 @@ window.DETOTI.PRODUTOS = {
         descricao: "Detergente de pH neutro para a limpeza do dia a dia. Remove gordura leve e sujeira de louças, bancadas, azulejos e pisos sem agredir as superfícies nem ressecar as mãos. Rende bem quando diluído em água e pode ser usado puro em sujeiras localizadas.",
         ficha: [["Aparência", "Líquido viscoso"], ["Cor", "Incolor ou amarelo-claro"], ["Perfume", "Neutro ou leve"], ["pH", "Neutro (6,5 a 7,5)"], ["Princípio ativo", "Tensoativo aniônico biodegradável"], ["Diluição de uso", "Até 1:50 em água, ou puro na esponja"], ["Validade", "24 meses"], ["Armazenamento", "Local fresco, longe do sol"]],
         variacoes: [
-          { marca: "Detergente Limpol Neutro", tam: ["500 mL", "5 L"], foto: "img/produtos/detergente-neutro-detergente-limpol-neutro-2.webp", fotos: ["img/produtos/detergente-neutro-detergente-limpol-neutro-3.webp"], fabricante: "Bombril" },
-          { marca: "Detergente Líquido Ypê Neutro", tam: ["500 mL", "5 L"], foto: "img/produtos/detergente-neutro-detergente-liquido-ype-neutro-2.webp", fotos: ["img/produtos/detergente-neutro-detergente-liquido-ype-neutro-3.webp"], fabricante: "Ypê" },
-          { marca: "Detergente Líquido Agi Fácil Neutro", tam: ["500 mL"], foto: "img/produtos/detergente-neutro-detergente-liquido-agifacil-neutro.webp", fabricante: "Archote" },
-          { marca: "Detergente Líquido Ypê Clear", tam: ["500 mL"], foto: "img/produtos/detergente-neutro-detergente-liquido-ype-clear.webp", fabricante: "Ypê" },
-          { marca: "Dergente Limpol Cristal", tam: ["500 mL", "5 L"], foto: "img/produtos/detergente-neutro-dergente-limpol-cristal.webp", fabricante: "Bombril", fotos: ["img/produtos/detergente-neutro-dergente-limpol-cristal-2.webp"] }
+          { marca: "Detergente Limpol Neutro", fabricante: "Bombril", tam: ["500 mL", "5 L"], foto: "img/produtos/detergente-neutro-detergente-limpol-neutro-2.webp", fotos: ["img/produtos/detergente-neutro-detergente-limpol-neutro-3.webp"] },
+          { marca: "Detergente Líquido Ypê Neutro", fabricante: "Ypê", tam: ["500 mL", "5 L"], foto: "img/produtos/detergente-neutro-detergente-liquido-ype-neutro-2.webp", fotos: ["img/produtos/detergente-neutro-detergente-liquido-ype-neutro-3.webp"] },
+          { marca: "Detergente Líquido Agi Fácil Neutro", fabricante: "Archote", tam: ["500 mL"], foto: "img/produtos/detergente-neutro-detergente-liquido-agifacil-neutro.webp" },
+          { marca: "Detergente Líquido Ypê Clear", fabricante: "Ypê", tam: ["500 mL"], foto: "img/produtos/detergente-neutro-detergente-liquido-ype-clear.webp" },
+          { marca: "Dergente Limpol Cristal", fabricante: "Bombril", tam: ["500 mL", "5 L"], foto: "img/produtos/detergente-neutro-dergente-limpol-cristal.webp", fotos: ["img/produtos/detergente-neutro-dergente-limpol-cristal-2.webp"] }
         ] },
       { nome: "Desengordurante", emb: "galao", tam: ["5 L"], desc: "Cozinhas, coifas e pisos com gordura.",
         variacoes: [
-          { marca: "Detergente Desincrustrante Seven Grill", tam: ["1 L", "5 L"], foto: "img/produtos/desengordurante-detergente-desincrustrante-seven-grill.webp", fotos: ["img/produtos/desengordurante-detergente-desincrustrante-seven-grill-2.webp"], fabricante: "Sevengel" },
-          { marca: "Desincrustrante PROKitchen Limpa Coifa e Grill", tam: ["5 L"], foto: "img/produtos/desengordurante-desincrustrante-prokitchen-limpa-coifa-e-gri.webp", fabricante: "Audax" }
+          { marca: "Detergente Desincrustrante Seven Grill", fabricante: "Sevengel", tam: ["1 L", "5 L"], foto: "img/produtos/desengordurante-detergente-desincrustrante-seven-grill.webp", fotos: ["img/produtos/desengordurante-detergente-desincrustrante-seven-grill-2.webp"] },
+          { marca: "Desincrustrante PROKitchen Limpa Coifa e Grill", fabricante: "Audax", tam: ["5 L"], foto: "img/produtos/desengordurante-desincrustrante-prokitchen-limpa-coifa-e-gri.webp" }
         ] },
       { nome: "Limpador pesado alcalino", emb: "galao", tam: ["5 L"], desc: "Sujeira difícil em pisos e áreas externas.",
         descricao: "Limpador de alta ação para sujeira difícil: barro, fuligem, manchas de pneu e encardido em pisos de garagens, calçadas, quadras e áreas externas. Pode ser usado com esfregão, vassoura ou lavadora de piso. Use luvas e enxágue bem depois da aplicação.",
@@ -56,25 +56,25 @@ window.DETOTI.PRODUTOS = {
         descricao: "Desinfetante de uso geral com perfume de lavanda. Limpa, elimina germes e bactérias e deixa o ambiente perfumado por mais tempo. Ideal para pisos, banheiros, áreas comuns, corredores e recepções. Pode ser usado diluído na limpeza diária ou puro em ralos e vasos sanitários.",
         ficha: [["Aparência", "Líquido"], ["Cor", "Lilás"], ["Perfume", "Lavanda"], ["pH", "Neutro (6 a 8)"], ["Princípio ativo", "Quaternário de amônio"], ["Ação", "Bactericida"], ["Diluição de uso", "1:10 a 1:30 na limpeza diária"], ["Validade", "24 meses"]],
         variacoes: [
-          { marca: "Desinfetante Lavanda", tam: ["5 L"], foto: "img/produtos/desinfetantes-valencia-desinfetante-lavanda.webp", fabricante: "Valência" },
-          { marca: "Desinfetante Dovie", tam: ["5 L"], foto: "img/produtos/desinfetantes-valencia-desinfetante-dovie.webp", fabricante: "Valência" },
-          { marca: "Desinfetante Casa Limpa", tam: ["5 L"], foto: "img/produtos/desinfetantes-valencia-desinfetante-casa-limpa.webp", fabricante: "Valência" },
-          { marca: "Desinfetante Floral", tam: ["5 L"], foto: "img/produtos/desinfetantes-valencia-desinfetante-floral.webp", fabricante: "Valência" },
-          { marca: "Desinfetante Giovanna Baby", tam: ["5 L"], foto: "img/produtos/desinfetantes-valencia-desinfetante-giovanna-baby.webp", fabricante: "Valência" },
-          { marca: "Desinfetante Brisa", tam: ["5 L"], foto: "img/produtos/desinfetantes-valencia-desinfetante-brisa.webp", fabricante: "Valência" },
-          { marca: "Desinfetante Talco", foto: "img/produtos/desinfetantes-valencia-desinfetante-talco.webp", fabricante: "Valência" }
+          { marca: "Desinfetante Lavanda", fabricante: "Valência", tam: ["5 L"], foto: "img/produtos/desinfetantes-valencia-desinfetante-lavanda.webp" },
+          { marca: "Desinfetante Dovie", fabricante: "Valência", tam: ["5 L"], foto: "img/produtos/desinfetantes-valencia-desinfetante-dovie.webp" },
+          { marca: "Desinfetante Casa Limpa", fabricante: "Valência", tam: ["5 L"], foto: "img/produtos/desinfetantes-valencia-desinfetante-casa-limpa.webp" },
+          { marca: "Desinfetante Floral", fabricante: "Valência", tam: ["5 L"], foto: "img/produtos/desinfetantes-valencia-desinfetante-floral.webp" },
+          { marca: "Desinfetante Giovanna Baby", fabricante: "Valência", tam: ["5 L"], foto: "img/produtos/desinfetantes-valencia-desinfetante-giovanna-baby.webp" },
+          { marca: "Desinfetante Brisa", fabricante: "Valência", tam: ["5 L"], foto: "img/produtos/desinfetantes-valencia-desinfetante-brisa.webp" },
+          { marca: "Desinfetante Talco", fabricante: "Valência", foto: "img/produtos/desinfetantes-valencia-desinfetante-talco.webp" }
         ] },
       { nome: "Desinfetantes Facilita", emb: "galao", tam: ["2 L", "5 L"], desc: "Perfume fresco para banheiros e áreas comuns.",
         descricao: "Desinfetante com perfume fresco de eucalipto, muito usado em banheiros, vestiários e áreas de grande circulação. Limpa e desinfeta pisos, azulejos, ralos e lixeiras, deixando sensação de ambiente limpo. Rende bem quando diluído em água.",
         ficha: [["Aparência", "Líquido"], ["Cor", "Verde"], ["Perfume", "Eucalipto"], ["pH", "Neutro (6 a 8)"], ["Princípio ativo", "Quaternário de amônio"], ["Ação", "Bactericida"], ["Diluição de uso", "1:10 a 1:30 na limpeza diária"], ["Validade", "24 meses"]],
         variacoes: [
-          { marca: "Desinfetante Facilita", tam: ["2 L", "5 L"], foto: "img/produtos/desinfetantes-facilita-desinfetante-facilita-5.webp", fabricante: "Audax", fotos: ["img/produtos/desinfetantes-facilita-desinfetante-facilita-6.webp"] }
+          { marca: "Desinfetante Facilita", fabricante: "Audax", tam: ["2 L", "5 L"], foto: "img/produtos/desinfetantes-facilita-desinfetante-facilita-5.webp", fotos: ["img/produtos/desinfetantes-facilita-desinfetante-facilita-6.webp"] }
         ] },
       { nome: "Desinfetantes Butterfly", emb: "galao", tam: ["5 L"], desc: "Perfume suave e duradouro.",
         descricao: "Desinfetante com perfume floral suave e duradouro, indicado para salas, quartos, recepções e ambientes onde o perfume não pode ser forte. Limpa e desinfeta pisos e superfícies laváveis, deixando o ambiente agradável por horas.",
         ficha: [["Aparência", "Líquido"], ["Cor", "Rosa"], ["Perfume", "Floral suave"], ["pH", "Neutro (6 a 8)"], ["Princípio ativo", "Quaternário de amônio"], ["Ação", "Bactericida"], ["Diluição de uso", "1:10 a 1:30 na limpeza diária"], ["Validade", "24 meses"]],
         variacoes: [
-          { marca: "Desinfetantes Butterfly", tam: ["5 L"], foto: "img/produtos/desinfetantes-butterfly-desinfetantes-butterfly-marine.webp", fabricante: "Audax", fotos: ["img/produtos/desinfetantes-butterfly-desinfetantes-butterfly.webp","img/produtos/desinfetantes-butterfly-desinfetantes-butterfly-2.webp","img/produtos/desinfetantes-butterfly-desinfetantes-butterfly-3.webp","img/produtos/desinfetantes-butterfly-desinfetantes-butterfly-4.webp"] }
+          { marca: "Desinfetantes Butterfly", fabricante: "Audax", tam: ["5 L"], foto: "img/produtos/desinfetantes-butterfly-desinfetantes-butterfly-marine.webp", fotos: ["img/produtos/desinfetantes-butterfly-desinfetantes-butterfly.webp", "img/produtos/desinfetantes-butterfly-desinfetantes-butterfly-2.webp", "img/produtos/desinfetantes-butterfly-desinfetantes-butterfly-3.webp", "img/produtos/desinfetantes-butterfly-desinfetantes-butterfly-4.webp"] }
         ] }
     ] },
     { grupo: "Água sanitária e cloro", produtos: [
@@ -82,20 +82,20 @@ window.DETOTI.PRODUTOS = {
         descricao: "Alvejante e bactericida à base de hipoclorito de sódio. Desinfeta pisos, banheiros, ralos, lixeiras e panos de limpeza, e ajuda a clarear roupas brancas. Também é usada na higienização de frutas e verduras, na diluição indicada no rótulo. Não misture com outros produtos.",
         ficha: [["Aparência", "Líquido"], ["Cor", "Amarelo-esverdeado claro"], ["Odor", "Característico de cloro"], ["Princípio ativo", "Hipoclorito de sódio"], ["Teor de cloro ativo", "2,0% a 2,5%"], ["Ação", "Alvejante e bactericida"], ["Validade", "6 meses"], ["Cuidados", "Não misturar com outros produtos"]],
         variacoes: [
-          { marca: "Água Sanitária Facilita", tam: ["1 L", "2 L", "5 L"], foto: "img/produtos/facilita-agua-sanitaria-facilita-5.webp", fotos: ["img/produtos/facilita-agua-sanitaria-facilita-7.webp","img/produtos/facilita-agua-sanitaria-facilita-8.webp"], fabricante: "Audax" },
-          { marca: "Água Sanitária Agi Fácil", tam: ["1 L", "2 L", "5 L"], foto: "img/produtos/facilita-agua-sanitaria-agi-facil.webp", fotos: ["img/produtos/facilita-agua-sanitaria-agi-facil-2.webp","img/produtos/facilita-agua-sanitaria-agi-facil-3.webp"], fabricante: "Archote" }
+          { marca: "Água Sanitária Facilita", fabricante: "Audax", tam: ["1 L", "2 L", "5 L"], foto: "img/produtos/facilita-agua-sanitaria-facilita-5.webp", fotos: ["img/produtos/facilita-agua-sanitaria-facilita-7.webp", "img/produtos/facilita-agua-sanitaria-facilita-8.webp"] },
+          { marca: "Água Sanitária Agi Fácil", fabricante: "Archote", tam: ["1 L", "2 L", "5 L"], foto: "img/produtos/facilita-agua-sanitaria-agi-facil.webp", fotos: ["img/produtos/facilita-agua-sanitaria-agi-facil-2.webp", "img/produtos/facilita-agua-sanitaria-agi-facil-3.webp"] }
         ] },
       { nome: "Hipoclorito de Sódio", emb: "galao", tam: ["1 L", "5 L"], desc: "Alta concentração para diluir.",
         descricao: "Hipoclorito de sódio em alta concentração, para quem precisa diluir e render mais. Usado na desinfecção de grandes áreas, caixas d'água, pisos, banheiros coletivos e no tratamento de água. Manuseie com luvas e sempre diluído conforme a orientação do rótulo.",
         ficha: [["Aparência", "Líquido"], ["Cor", "Amarelo-esverdeado"], ["Odor", "Característico de cloro"], ["Princípio ativo", "Hipoclorito de sódio"], ["Teor de cloro ativo", "10% a 12%"], ["Uso", "Sempre diluído"], ["Validade", "3 a 6 meses"], ["Cuidados", "Usar luvas e óculos; guardar fechado e longe do sol"]],
         variacoes: [
-          { marca: "Hipoclorito de Sódio Butterfly", tam: ["1 L", "5 L"], foto: "img/produtos/hipoclorito-de-sodio-hipoclorito-de-sodio-butterfly.webp", fabricante: "Audax", fotos: ["img/produtos/hipoclorito-de-sodio-hipoclorito-de-sodio-butterfly-2.webp"] },
-          { marca: "Hipoclorito de Sódio Agi Pro Deep Wash", tam: ["5 L"], foto: "img/produtos/hipoclorito-de-sodio-hipoclorito-de-sodio-agi-pro.webp", fabricante: "Archote" }
+          { marca: "Hipoclorito de Sódio Butterfly", fabricante: "Audax", tam: ["1 L", "5 L"], foto: "img/produtos/hipoclorito-de-sodio-hipoclorito-de-sodio-butterfly.webp", fotos: ["img/produtos/hipoclorito-de-sodio-hipoclorito-de-sodio-butterfly-2.webp"] },
+          { marca: "Hipoclorito de Sódio Agi Pro Deep Wash", fabricante: "Archote", tam: ["5 L"], foto: "img/produtos/hipoclorito-de-sodio-hipoclorito-de-sodio-agi-pro.webp" }
         ] },
       { nome: "Detergente Clorado", emb: "galao", tam: ["5 L"],
         variacoes: [
-          { marca: "Detergente Clorado Gold", tam: ["5 L"], foto: "img/produtos/detergente-clorado-detergente-clorado-gold.webp", fabricante: "Audax" },
-          { marca: "Detergente Clorado Agi Pro Cleene", tam: ["5 L"], foto: "img/produtos/detergente-clorado-detergente-clorado-agi-pro-cleene.webp", fabricante: "Archote" }
+          { marca: "Detergente Clorado Gold", fabricante: "Audax", tam: ["5 L"], foto: "img/produtos/detergente-clorado-detergente-clorado-gold.webp" },
+          { marca: "Detergente Clorado Agi Pro Cleene", fabricante: "Archote", tam: ["5 L"], foto: "img/produtos/detergente-clorado-detergente-clorado-agi-pro-cleene.webp" }
         ] }
     ] },
     { grupo: "Limpadores multiuso e limpa-vidros", produtos: [
@@ -103,19 +103,19 @@ window.DETOTI.PRODUTOS = {
         descricao: "Limpador pronto para uso que tira gordura e sujeira do dia a dia de bancadas, mesas, azulejos, portas, interruptores e eletrodomésticos. Seca rápido e não deixa resíduos. A versão de 5 L serve para reabastecer os borrifadores.",
         ficha: [["Aparência", "Líquido"], ["Cor", "Incolor ou azul"], ["Perfume", "Leve"], ["pH", "Levemente alcalino (8 a 10)"], ["Princípio ativo", "Tensoativos e solventes"], ["Uso", "Pronto para uso"], ["Secagem", "Rápida, sem resíduo"], ["Validade", "24 meses"]],
         variacoes: [
-          { marca: "Limpador Veja Multiuso Gold Original", tam: ["500 mL"], foto: "img/produtos/limpador-multiuso-limpador-veja-multiuso-gold-original.webp", fotos: ["img/produtos/limpador-multiuso-limpador-veja-multiuso-gold-original-2.webp"], fabricante: "Veja" },
-          { marca: "Limpador Multiuso Facilita", tam: ["500 mL"], foto: "img/produtos/limpador-multiuso-limpador-multiuso-facilita.webp", fabricante: "Audax", fotos: ["img/produtos/limpador-multiuso-limpador-multiuso-facilita-2.webp","img/produtos/limpador-multiuso-limpador-multiuso-facilita-3.webp","img/produtos/limpador-multiuso-limpador-multiuso-facilita-4.webp","img/produtos/limpador-multiuso-limpador-multiuso-facilita-5.webp"] },
-          { marca: "Multiuso Perfumado Incolor Valência", tam: ["5 L"], foto: "img/produtos/limpador-multiuso-multiuso-perfumado-incolor-valencia.webp", fabricante: "Valência" },
-          { marca: "Multiuso Poly Valência", tam: ["5 L"], foto: "img/produtos/limpador-multiuso-multiuso-poly-valencia.webp", fabricante: "Valência" },
-          { marca: "Limpador Multiplic Multiuso Butterfly", tam: ["5 L"], foto: "img/produtos/limpador-multiuso-limpador-multiplic-multiuso-butterfly.webp", fabricante: "Audax" }
+          { marca: "Limpador Veja Multiuso Gold Original", fabricante: "Veja", tam: ["500 mL"], foto: "img/produtos/limpador-multiuso-limpador-veja-multiuso-gold-original.webp", fotos: ["img/produtos/limpador-multiuso-limpador-veja-multiuso-gold-original-2.webp"] },
+          { marca: "Limpador Multiuso Facilita", fabricante: "Audax", tam: ["500 mL"], foto: "img/produtos/limpador-multiuso-limpador-multiuso-facilita.webp", fotos: ["img/produtos/limpador-multiuso-limpador-multiuso-facilita-2.webp", "img/produtos/limpador-multiuso-limpador-multiuso-facilita-3.webp", "img/produtos/limpador-multiuso-limpador-multiuso-facilita-4.webp", "img/produtos/limpador-multiuso-limpador-multiuso-facilita-5.webp"] },
+          { marca: "Multiuso Perfumado Incolor Valência", fabricante: "Valência", tam: ["5 L"], foto: "img/produtos/limpador-multiuso-multiuso-perfumado-incolor-valencia.webp" },
+          { marca: "Multiuso Poly Valência", fabricante: "Valência", tam: ["5 L"], foto: "img/produtos/limpador-multiuso-multiuso-poly-valencia.webp" },
+          { marca: "Limpador Multiplic Multiuso Butterfly", fabricante: "Audax", tam: ["5 L"], foto: "img/produtos/limpador-multiuso-limpador-multiplic-multiuso-butterfly.webp" }
         ] },
       { nome: "Limpa-vidros", emb: "borrifador", tam: ["500 mL", "5 L"], desc: "Vidros e espelhos sem manchas.",
         descricao: "Limpa vidros, espelhos, janelas, vitrines e telas de vidro sem deixar manchas nem marcas de pano. Secagem rápida e brilho na hora. Aplique com borrifador e espalhe com pano macio ou papel toalha.",
         ficha: [["Aparência", "Líquido"], ["Cor", "Azul"], ["Perfume", "Leve"], ["pH", "Levemente alcalino (8 a 10)"], ["Princípio ativo", "Álcool e tensoativos"], ["Uso", "Pronto para uso"], ["Secagem", "Rápida, sem manchas"], ["Validade", "24 meses"]],
         variacoes: [
-          { marca: "Limpa Vidros Veja Vidrex", tam: ["500 mL"], foto: "img/produtos/limpa-vidros-limpa-vidros-veja-vidrex.webp", fabricante: "Veja" },
-          { marca: "Limpa Vidros Facilita", tam: ["500 mL"], foto: "img/produtos/limpa-vidros-limpa-vidros-facilita.webp", fabricante: "Audax" },
-          { marca: "Limpa Vidros Vidrax Butterfly", tam: ["5 L"], foto: "img/produtos/limpa-vidros-limpa-vidros-vidrax-butterfly.webp", fabricante: "Audax" }
+          { marca: "Limpa Vidros Veja Vidrex", fabricante: "Veja", tam: ["500 mL"], foto: "img/produtos/limpa-vidros-limpa-vidros-veja-vidrex.webp" },
+          { marca: "Limpa Vidros Facilita", fabricante: "Audax", tam: ["500 mL"], foto: "img/produtos/limpa-vidros-limpa-vidros-facilita.webp" },
+          { marca: "Limpa Vidros Vidrax Butterfly", fabricante: "Audax", tam: ["5 L"], foto: "img/produtos/limpa-vidros-limpa-vidros-vidrax-butterfly.webp" }
         ] }
     ] },
     { grupo: "Ceras e produtos para pisos", produtos: [
@@ -132,18 +132,40 @@ window.DETOTI.PRODUTOS = {
     { grupo: "Sabonete líquido e álcool 70%", produtos: [
       { nome: "Sabonete líquido", emb: "galao", tam: ["5 L"], desc: "Para refil de saboneteiras.",
         descricao: "Sabonete líquido perfumado para refil de saboneteiras e dispensers. Limpa as mãos com espuma cremosa e não resseca a pele. Ideal para banheiros de empresas, condomínios, escolas, asilos e restaurantes.",
-        ficha: [["Aparência", "Líquido perolado"], ["Cor", "Branco, rosa ou verde"], ["Perfume", "Suave"], ["pH", "Neutro, compatível com a pele (5,5 a 7)"], ["Base", "Tensoativos suaves e emolientes"], ["Uso", "Puro, em saboneteira ou dispenser"], ["Validade", "24 meses"]] },
+        ficha: [["Aparência", "Líquido perolado"], ["Cor", "Branco, rosa ou verde"], ["Perfume", "Suave"], ["pH", "Neutro, compatível com a pele (5,5 a 7)"], ["Base", "Tensoativos suaves e emolientes"], ["Uso", "Puro, em saboneteira ou dispenser"], ["Validade", "24 meses"]],
+        variacoes: [
+          { marca: "Sabonete Líquido Perolado Erva Doce Valência", fabricante: "Valência", tam: ["5 L"], foto: "img/produtos/sabonete-liquido-sabonete-liquido-perolado-erva-doce-valenci.webp" }
+        ] },
       { nome: "Álcool 70% líquido", emb: "frasco", tam: ["1 L", "5 L"], desc: "Higienização de superfícies.",
         descricao: "Álcool etílico 70% para higienizar superfícies: mesas, maçanetas, corrimãos, teclados, balcões e equipamentos. Evapora rápido e não deixa resíduos. Mantenha longe do fogo e fora do alcance de crianças.",
-        ficha: [["Aparência", "Líquido"], ["Cor", "Incolor"], ["Odor", "Característico de álcool"], ["Composição", "Álcool etílico 70% INPM"], ["Ação", "Antisséptico de superfícies"], ["Uso", "Pronto para uso"], ["Validade", "24 meses"], ["Cuidados", "Inflamável; longe do fogo"]] },
-      { nome: "Álcool em gel 70%", emb: "frasco", tam: ["500 mL", "5 L"], desc: "Higiene das mãos.",
+        ficha: [["Aparência", "Líquido"], ["Cor", "Incolor"], ["Odor", "Característico de álcool"], ["Composição", "Álcool etílico 70% INPM"], ["Ação", "Antisséptico de superfícies"], ["Uso", "Pronto para uso"], ["Validade", "24 meses"], ["Cuidados", "Inflamável; longe do fogo"]],
+        variacoes: [
+          { marca: "Álcool Facilita Bactericida 70º", fabricante: "Audax", tam: ["1 L", "5 L"], foto: "img/produtos/alcool-70-liquido-alcool-facilita-bactericida-70.webp" }
+        ] },
+      { nome: "Álcool 92% líquido", emb: "frasco", tam: ["1 L"],
+        variacoes: [
+          { marca: "Álcool Facilita 92,8º", fabricante: "Audax", tam: ["1 L"], foto: "img/produtos/alcool-92-liquido-alcool-facilita-92-8.webp" }
+        ] },
+      { nome: "Álcool 46% líquido", emb: "frasco", tam: ["1 L"],
+        variacoes: [
+          { marca: "Álcool Facilita Tradicional 46º", fabricante: "Audax", tam: ["1 L"], foto: "img/produtos/alcool-46-liquido-alcool-facilita-tradicional-46.webp" },
+          { marca: "Álcool Perfumado Lavanda Coperalcool 46°INPM", fabricante: "Coperalcool", tam: ["1 L"], foto: "img/produtos/alcool-46-liquido-alcool-perfumado-lavanda-coperalcool-46-in-2.webp" }
+        ] },
+      { nome: "Álcool em gel 70%", emb: "frasco", tam: ["500 mL", "1 L", "5 L"], desc: "Higiene das mãos.",
         descricao: "Álcool em gel 70% para higiene das mãos quando não há água e sabonete por perto. Seca rápido e não deixa as mãos grudentas. A versão de 5 L serve para reabastecer frascos e dispensers de parede.",
-        ficha: [["Aparência", "Gel"], ["Cor", "Incolor"], ["Odor", "Característico de álcool"], ["Composição", "Álcool etílico 70% INPM e espessante"], ["Uso", "Puro, nas mãos secas"], ["Hidratante", "Com emoliente"], ["Validade", "24 meses"], ["Cuidados", "Inflamável; longe do fogo"]] }
+        ficha: [["Aparência", "Gel"], ["Cor", "Incolor"], ["Odor", "Característico de álcool"], ["Composição", "Álcool etílico 70% INPM e espessante"], ["Uso", "Puro, nas mãos secas"], ["Hidratante", "Com emoliente"], ["Validade", "24 meses"], ["Cuidados", "Inflamável; longe do fogo"]],
+        variacoes: [
+          { marca: "Álcool em Gel All Clean 70º", fabricante: "Audax", tam: ["500 mL", "1 L", "5 L"], foto: "img/produtos/alcool-em-gel-70-alcool-em-gel-all-clean-70.webp", fotos: ["img/produtos/alcool-em-gel-70-alcool-em-gel-all-clean-70-2.webp", "img/produtos/alcool-em-gel-70-alcool-em-gel-all-clean-70-3.webp"] }
+        ] }
     ] },
     { grupo: "Aromatizantes e odorizadores", produtos: [
-      { nome: "Aromatizante de ambiente", emb: "spray", tam: ["360 mL"], desc: "Perfume rápido para salas e recepções.",
+      { nome: "Aromatizante de ambiente", emb: "spray", tam: ["145", "400 mL"], desc: "Perfume rápido para salas e recepções.",
         descricao: "Aromatizante em spray que perfuma salas, recepções, banheiros e escritórios em segundos. Neutraliza odores e deixa o ambiente agradável para quem chega. Basta borrifar para o alto, longe de pessoas e alimentos.",
-        ficha: [["Apresentação", "Aerossol"], ["Volume", "360 mL"], ["Fragrâncias", "Lavanda, floral, cítrico, talco"], ["Uso", "Borrifar para o alto, longe de pessoas"], ["Duração do perfume", "Algumas horas"], ["Validade", "36 meses"], ["Cuidados", "Inflamável; não perfurar a lata"]] },
+        ficha: [["Apresentação", "Aerossol"], ["Volume", "360 mL"], ["Fragrâncias", "Lavanda, floral, cítrico, talco"], ["Uso", "Borrifar para o alto, longe de pessoas"], ["Duração do perfume", "Algumas horas"], ["Validade", "36 meses"], ["Cuidados", "Inflamável; não perfurar a lata"]],
+        variacoes: [
+          { marca: "Aromatizador de Ambientes Ultra Fresh", fabricante: "Dom Line", tam: ["400 mL"], foto: "img/produtos/aromatizante-de-ambiente-aromatizador-de-ambientes-ultra-fre.webp", fotos: ["img/produtos/aromatizante-de-ambiente-aromatizador-de-ambientes-ultra-fre-2.webp", "img/produtos/aromatizante-de-ambiente-aromatizador-de-ambientes-ultra-fre-3.webp", "img/produtos/aromatizante-de-ambiente-aromatizador-de-ambientes-ultra-fre-4.webp", "img/produtos/aromatizante-de-ambiente-aromatizador-de-ambientes-ultra-fre-5.webp"] },
+          { marca: "Difusor de Aromas", fabricante: "Mil Aromas", tam: ["145 mL"], foto: "img/produtos/aromatizante-de-ambiente-difusor-de-aromas.webp", fotos: ["img/produtos/aromatizante-de-ambiente-difusor-de-aromas-2.webp", "img/produtos/aromatizante-de-ambiente-difusor-de-aromas-3.webp", "img/produtos/aromatizante-de-ambiente-difusor-de-aromas-4.webp"] }
+        ] },
       { nome: "Pastilha sanitária", emb: "pote", tam: ["Caixa com 12"], desc: "Perfuma e limpa a cada descarga.",
         descricao: "Pastilha que se coloca na caixa acoplada ou no vaso para limpar e perfumar a cada descarga. Ajuda a evitar manchas e o acúmulo de sujeira no vaso sanitário. Prática para banheiros de uso coletivo.",
         ficha: [["Apresentação", "Pastilha sólida"], ["Embalagem", "Caixa com 12"], ["Uso", "Na caixa acoplada ou no vaso"], ["Duração", "Cerca de 30 dias por pastilha"], ["Fragrâncias", "Lavanda, pinho, floral"], ["Ação", "Limpa e perfuma a cada descarga"], ["Validade", "36 meses"]] }
